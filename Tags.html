@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Basics of HTML tags">
+    <title>Html Tags</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HTML Tags Example -->
+    <div class="container">
+
+    <div class="sentence">
+    <h3 class="sentence">Sentence/Words/letters modication tags</h3>
+
+    <h4>mark tag : to highlight a word</h4>
+    <p>testing <mark>mark</mark> element tag</p>
+
+    <h4>del tag :to strike the content</h4>
+    <p>testing delete tag <del>strike</del> an element</p>
+
+    <h4>small tag : to make the content small</h4>
+    <p>small tag is used to decrease the <small>size</small> of text</p>
+
+    <h4>sub tag : to write content below the line</h4>
+    <p>H<sub>2</sub>O</p>
+
+    <h4>sup tag : to write contect up the line</h4>
+    <p>2<sup>5</sup> = 36</p>
+
+    </div>
+
+    <!-- image tag and anchor tag -->
+
+    <div class="image">
+        <h3>image Tag</h3>
+        <img src="https://imagekit.io/blog/content/images/2019/12/image-optimization.jpg" height="200" width="200" alt="pictureof man using his macbook">
+    </div>
+
+    <div class="anchor">
+    <h3>anchor Tag</h3>
+    <a href="https://www.wikipedia.org/" target="_blank">Go to wikipedia</a> 
+    
+    <h3>anchor tag with icon</h3>
+    <a href="https://www.wikipedia.org/" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/1200px-Wikipedia-logo-v2.svg.png" alt="wikipedia image" height="50" width="50">
+    </a>
+    </div>
+
+<!-- list tags and table tag -->
+
+<div class="lists">
+    <ul>
+    <h3>List Tags</h3>
+    <h4>unordered list : ul tag</h4>
+        <li>html</li>
+        <li>css</li>
+        <li>javascript</li>
+    </ul>
+
+    <ol>
+    <h4>ordered list : ol tag</h4>
+        <li>html</li>
+        <li>css</li>
+        <li>javascript</li>
+    </ol>
+</div>
+
+<div class="table">
+    <h3>Table Tag</h3>
+    <table border="1">
+        <caption>Sample Table</caption>
+        <tr>
+            <th>Firstname</th>
+            <th>Lastname</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Jill</td>
+            <td>Smith</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>Eve</td>
+            <td>Jackson</td>
+            <td>94</td>
+        </tr>
+    </table>
+</div>
+
+<!--forms-->
+
+<div class="forms">
+    <h3>Form Tags</h3>
+ <form action="/submit_form" method="post">
+
+    <label for="name">Enter your name</label>
+    <input type="text", id="name", name="name", placeholder="Your name here">
+    <br>
+    <label for="email">Enter your email ID</label>
+    <input type="email", id="email", name ="email", placeholder="Your email here">
+    <br>
+    <label for="password">Enter your password</label>
+    <input type="password", id="password", name="password", placeholder="Your password here">
+    <br>
+    <label for="contact">Enter your contact number</label>
+    <input type="tel", id="contact", name="contact", placeholder="Your contact number here">
+    <br>
+    
+<!--personal details-->
+    <fieldset>
+        <legend>Personal Information</legend>
+    <input type="radio", id="male", name="gender", value="male">
+    <label for="male">Male</label>
+    <input type="radio", id="female", name="gender", value="female">
+    <label for="male">Female</label>
+    <br>
+    <label for="age">Enter your age</label>
+    <input type="number", name="age", id="age", min="1", max="100", >
+    <br>
+    <label for="dob">Enter your date of birth</label>
+    <input type="date", id="dob", name="dob">
+    <p>Select your hobbies</p>
+    <input type="checkbox", id="reading", name="hobbies", value="reading"> Reading
+    <label for="reading"></label>
+    <input type="checkbox", id="traveling", name="hobbies", value="traveling"> Traveling
+    <label for="travelling"></label>
+    <input type="checkbox", id="sports", name="hobbies", value="sports"> Sports
+    <label for="sports"></label>
+    <br>
+    </fieldset>
+    <!--acadamic details-->
+    <fieldset>
+        <legend>Acadamics</legend>
+    <label for="degree">Qualification</label>
+    <select name="Qualification"  id="degree">
+    <option value="BTech">BTech</option>
+    <option value="MCA">MCA</option>
+    <option value="BCom">BCom</option>
+    <option value="Designing">Designing</option>
+    </select>
+    <br>
+    <label for="about">Recent project you have done</label>
+    <textarea id="about", name="about", rows="4", cols="50" placeholder="Describe here..."></textarea>
+    <br>
+    <label for="rate">knowledge on web dev</label>
+    <input type="range", id="rate" name="knowledge rate", min="1", max="5">
+    <br>
+    <label for="resume">Upload your resume</label>
+    <input type="file" id="resume" name="resume">
+    </fieldset>
+
+    <input type="submit", value="Submit">
+    <input type="reset", value="Reset">     
+ </form>
+</div>
+
+</body>
+</html>
